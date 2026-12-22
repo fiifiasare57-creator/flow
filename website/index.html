@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flow for Windows</title>
+<meta name="description" content="Frosted-glass desktop widgets for Windows 10 and 11: music, Wi-Fi, weather, focus timer, tasks and calendar in one small file.">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; color: #fff; line-height: 1.6;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background:
+      radial-gradient(900px 600px at 12% 8%, #1f8fae 0%, transparent 65%),
+      radial-gradient(800px 700px at 92% 35%, #2a4bb8 0%, transparent 60%),
+      #0a1b35;
+  }
+  main { max-width: 940px; margin: 0 auto; padding: 64px 20px 80px; }
+  h1 { font-size: clamp(2.4rem, 7vw, 4.2rem); font-weight: 300; line-height: 1.1; letter-spacing: -0.02em; }
+  .lead { max-width: 34em; font-size: 1.15rem; margin: 18px 0 28px; color: #d6e8f5; }
+  .get {
+    display: inline-block; padding: 14px 30px; border-radius: 999px; color: #fff; text-decoration: none; font-size: 1.05rem;
+    background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.45);
+    -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  }
+  .get:hover { background: #1c9fc0; }
+  a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .small { font-size: .9rem; color: #a9c6da; margin-top: 12px; }
+  figure { margin: 40px 0 24px; }
+  video { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid rgba(255,255,255,.3); }
+  section {
+    padding: 28px; border-radius: 26px; margin-top: 22px;
+    background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.2);
+    -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px);
+  }
+  h2 { font-size: 1.4rem; font-weight: 400; margin-bottom: 10px; }
+  ol, ul { padding-left: 1.2em; }
+  li { margin: 6px 0; max-width: 44em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Flow</h1>
+  <p class="lead">Your desktop, made of glass. Music and Wi-Fi controls, weather, a focus timer, tasks and a calendar that sit on your wallpaper. One small file, nothing to install.</p>
+  <a class="get" href="Flow.exe" download>Download for Windows</a>
+  <p class="small">Flow.exe, about 260 KB. For Windows 10 and 11. It does not run on Mac or phones.</p>
+
+  <figure>
+    <video src="demo.mp4" poster="poster.png" width="1280" height="720" autoplay muted loop playsinline controls
+           aria-label="Flow in use: starting a focus timer, setting a city, adding a task, hiding a widget and dragging one to a new place."></video>
+    <figcaption class="small">A demo made from the app's own screens, with sample data.</figcaption>
+  </figure>
+
+  <section>
+    <h2>Open it</h2>
+    <ol>
+      <li>Download the file and keep it in a folder of its own, such as Documents\Flow. Your city, tasks and layout are saved beside it.</li>
+      <li>Double-click it.</li>
+      <li>Windows may say "Windows protected your PC", because the app is not signed. If you trust whoever sent you here, choose <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>What leaves your laptop</h2>
+    <ul>
+      <li>If you set a city, the app sends its name to <strong>open-meteo.com</strong> to fetch the weather.</li>
+      <li>Your tasks and layout are saved in files on your own laptop.</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

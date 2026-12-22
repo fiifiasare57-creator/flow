@@ -1,0 +1,15 @@
+# personal settings
+city.txt
+tasks.txt
+layout.txt
+off.txt
+lockscreen.png
+
+# builds, archives, old files
+/Flow.exe
+/Flow.scr
+*.zip
+share/
+unused/
+preview/*
+!preview/widgets.png
